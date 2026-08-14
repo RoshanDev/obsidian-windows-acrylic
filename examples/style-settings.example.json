@@ -1,0 +1,15 @@
+{
+  "obsidian-transparent@@preset-mode": "preset-true-glass",
+  "obsidian-transparent@@glass-opacity": 0.1,
+  "obsidian-transparent@@bg-type": "bg-auto",
+  "obsidian-transparent@@background-blur": 50,
+  "obsidian-transparent@@ui-blur": 32,
+  "obsidian-transparent@@bg-tint-color": "#B56A24",
+  "obsidian-transparent@@bg-tint-opacity": 0,
+  "obsidian-transparent@@code-block-tint-opacity": 0.02,
+  "obsidian-transparent@@inline-code-tint-opacity": 0.02,
+  "obsidian-transparent@@animationspeed": 350,
+  "obsidian-transparent@@file-line-width": 760,
+  "obsidian-transparent@@border-opacity": 0.16,
+  "obsidian-transparent@@accent-everywhere": false
+}

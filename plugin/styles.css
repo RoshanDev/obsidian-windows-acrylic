@@ -1,0 +1,111 @@
+html.windows-acrylic-active,
+body.windows-acrylic-active,
+body.windows-acrylic-active .app-container,
+body.windows-acrylic-active .horizontal-main-container,
+body.windows-acrylic-active .workspace,
+body.windows-acrylic-active .workspace-split,
+body.windows-acrylic-active .workspace-leaf,
+body.windows-acrylic-active .workspace-tab-container {
+  background-color: transparent !important;
+}
+
+body.windows-acrylic-active.theme-dark {
+  --kolorboku: rgba(240, 243, 247, 0.9);
+  --text-normal: rgba(245, 247, 250, 0.94);
+  --text-muted: rgba(222, 227, 233, 0.72);
+  --text-faint: rgba(215, 221, 228, 0.5);
+  --text-on-accent: #11151a;
+  --interactive-accent: #e7a34b;
+  --interactive-accent-hover: #f1b664;
+  --link-color: #efb45d;
+  --link-color-hover: #f7c77e;
+  --h1-color: rgba(250, 251, 252, 0.97);
+  --h2-color: rgba(246, 248, 250, 0.93);
+  --h3-color: rgba(238, 242, 246, 0.88);
+  --background-modifier-border: rgba(255, 255, 255, 0.12);
+  --background-modifier-border-hover: rgba(255, 255, 255, 0.18);
+}
+
+body.windows-acrylic-active.preset-true-glass .app-container::before {
+  background-color: rgba(8, 11, 15, var(--glass-opacity, 0.1)) !important;
+  backdrop-filter: blur(34px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(34px) saturate(130%) !important;
+}
+
+body.windows-acrylic-active.preset-true-glass .app-container::after {
+  background: rgba(7, 10, 14, 0.5) !important;
+  mix-blend-mode: normal !important;
+}
+
+body.windows-acrylic-active .titlebar {
+  background-color: rgba(10, 13, 17, 0.28) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.windows-acrylic-active .workspace-ribbon,
+body.windows-acrylic-active .mod-sidedock .workspace-leaf-content,
+body.windows-acrylic-active .workspace-sidedock-vault-profile {
+  background-color: rgba(11, 15, 20, 0.2) !important;
+  backdrop-filter: blur(28px) saturate(140%);
+  -webkit-backdrop-filter: blur(28px) saturate(140%);
+}
+
+body.windows-acrylic-active .mod-sidedock.mod-left-split {
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.windows-acrylic-active .mod-sidedock.mod-right-split {
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.windows-acrylic-active .workspace-split.mod-root .workspace-leaf-content {
+  background-color: rgba(9, 12, 16, 0.24) !important;
+  backdrop-filter: blur(12px) saturate(115%);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+}
+
+body.windows-acrylic-active .workspace-split.mod-root .workspace-tab-header-container {
+  background-color: rgba(9, 12, 16, 0.18) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.windows-acrylic-active .workspace-tab-header.is-active,
+body.windows-acrylic-active .nav-file-title.is-active,
+body.windows-acrylic-active .tree-item-self.is-active {
+  background-color: rgba(255, 255, 255, 0.09) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+body.windows-acrylic-active .nav-file-title.is-active,
+body.windows-acrylic-active .tree-item-self.is-active {
+  border-radius: 10px;
+}
+
+body.windows-acrylic-active .markdown-reading-view,
+body.windows-acrylic-active .markdown-source-view.mod-cm6 .cm-scroller {
+  line-height: 1.65;
+}
+
+body.windows-acrylic-active .markdown-rendered code,
+body.windows-acrylic-active .cm-inline-code {
+  background-color: rgba(231, 163, 75, 0.12) !important;
+  color: #f3bd72;
+  border: 1px solid rgba(231, 163, 75, 0.18);
+}
+
+body.windows-acrylic-active .modal,
+body.windows-acrylic-active .menu,
+body.windows-acrylic-active .popover,
+body.windows-acrylic-active .prompt,
+body.windows-acrylic-active .suggestion-container {
+  background-color: rgba(14, 18, 23, 0.78) !important;
+  backdrop-filter: blur(32px) saturate(150%);
+  -webkit-backdrop-filter: blur(32px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.38);
+}
+
+body.windows-acrylic-unavailable.preset-true-glass .app-container::before {
+  background-color: rgba(18, 20, 24, 0.88) !important;
+}

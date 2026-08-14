@@ -1,0 +1,10 @@
+{
+  "id": "windows-acrylic-bridge",
+  "name": "Windows Acrylic Bridge",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.8",
+  "description": "Applies the native Windows acrylic backdrop to Obsidian.",
+  "author": "RoshanDev",
+  "authorUrl": "https://github.com/RoshanDev",
+  "isDesktopOnly": true
+}
