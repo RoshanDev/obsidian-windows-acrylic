@@ -7,11 +7,17 @@ The plugin asks Electron to apply the native `acrylic` background material. The
 included CSS then adds a dark neutral tint, readable text, translucent panels,
 subtle borders, and restrained amber accents.
 
+![Sanitized Obsidian Windows Acrylic preview](assets/obsidian-windows-acrylic-preview.png)
+
+> Sanitized illustrative preview based on the working configuration. It contains
+> no vault content, usernames, local paths, dates, or machine-specific data.
+
 ## What is included
 
 - `plugin/`: the local Obsidian plugin (`main.js`, `manifest.json`, and `styles.css`)
 - `examples/appearance.example.json`: the relevant Obsidian appearance keys
 - `examples/style-settings.example.json`: settings for the Transparent theme
+- `assets/obsidian-windows-acrylic-preview.png`: metadata-clean public preview
 
 No vault notes, local paths, installed-plugin inventory, runtime status, or
 machine-specific font configuration are included.
